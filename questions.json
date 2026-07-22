@@ -1,0 +1,281 @@
+{
+  "heading": "G8_Expanding Brackets",
+  "topics": [
+    {
+      "heading": "Expanding Brackets",
+      "questions": [
+
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Expand the following expression by distributing the term outside the brackets.<br>",
+      "5(2x + 7)",
+      "<br>= ______ ( ______ ) + ______ ( ______ )",
+      "<br><br>= ______ + ______"
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["5", "2x", "5", "7", "10x", "35"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Expand the brackets in the following.<br>",
+      "4(3a − b)",
+      "<br>= ______ ( ______ ) − ______ ( ______ )",
+      "<br><br>= ______ − ______"
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["4", "3a", "4", "b", "12a", "4b"]
+  }
+,
+{
+  "questionNo": 3,
+  "question": [
+    "Remove the brackets in the following expression.<br>",
+    "−8(4 + y)",
+    "<br>= ______ ( ______ ) + ______ ( ______ )",
+    "<br><br>= ______ − ______"
+  ],
+  "input": ["", "", "", "", "", ""],
+  "answer": ["-8", "4", "-8", "y", "-32", "8y"]
+},
+
+  {
+    "questionNo": 4,
+    "question": [
+      "Use the distributive law to remove the grouping symbols.<br>",
+      "−3m(5p + 2m)",
+      "<br>= ______ ( ______ ) ___dropdown___ ______ ( ______ )",
+      "<br><br>= ______ ___dropdown___ ______ ___super___"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "","",""],
+    "answer": ["-3m", "5p", "+", "-3m", "2m", "-15mp", "−", "6m","2"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Use the distributive law to remove the grouping symbols.<br>",
+      "−8y(r − s)",
+      "<br>= ______ ( ______ ) ___dropdown___ ______ ( ______ )",
+      "<br><br>= ______ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "","",""],
+    "answer": ["-8y", "r", "−", "-8y", "s", "-8ry", "+", "8sy"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Rewrite the expression without brackets and simplify.<br>",
+      "−4x(3x − 5y)",
+      "<br>= ______ ( ______ ) ___dropdown___ ______ ( ______ )",
+      "<br><br>= ______ ___super___ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "","","",""],
+    "answer": ["-4x", "3x", "−", "-4x", "5y", "-12x","2", "+", "20xy"]
+  }
+,
+
+  {
+    "questionNo": 7,
+    "question": [
+      "Complete the following expansion.<br>",
+      "7(p + 4) = 7p + ______"
+    ],
+    "input": [""],
+    "answer": ["28"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Complete the following expansion.<br>",
+      "6(2m + 3n) = 12m + ______n"
+    ],
+    "input": [""],
+    "answer": ["18"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Complete the following expansion.<br>",
+      "9(4r − 2) = 36r − ______"
+    ],
+    "input": [""],
+    "answer": ["18"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Complete the following expansion.<br>",
+      "7(5a − 3b) = 35a − ______b"
+    ],
+    "input": [""],
+    "answer": ["21"]
+  },
+ {
+  "questionNo": 11,
+  "question": [
+    "Mason tried to simplify <b>7b(b + 4)</b>.<br><br>He wrote: <b>7b² + 28</b>.<br>What mistake did he make?"
+  ],
+  "options": [
+    { "text": "He multiplied the wrong terms" },
+    { "text": "He added the terms instead of multiplying" },
+    { "text": "He forgot to square b" },
+    { "text": "He forgot to multiply b with 4" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 12,
+  "question": [
+    "Olivia tried to simplify <b>5n(3n + 2)</b>.<br><br>She wrote: <b>15n + 10n</b>.<br>What mistake did she make?"
+  ],
+  "options": [
+    { "text": "She forgot to multiply n × n" },
+    { "text": "She used addition instead of multiplication" },
+    { "text": "She forgot the distributive law" },
+    { "text": "She multiplied the wrong coefficient" }
+  ],
+  "answer": 0
+},
+
+  {
+    "questionNo": 13,
+    "question": [
+      "Expand the following expression by distributing the term outside the brackets.<br>",
+      "4p(3x + 2y + 5)",
+      "<br>= ______ ( ______ ) ___dropdown___ ______ ( ______ ) ___dropdown___ ______ ( ______ )",
+      "<br><br>= ______ ___dropdown___ ______ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "", "", "", "","","","",""],
+    "answer": [
+      "4p",
+      "3x",
+      "+",
+      "4p",
+      "2y",
+      "+",
+      "4p",
+      "5",
+      "12px",
+      "+",
+      "8py",
+      "+",
+      "20p"
+    ]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Rewrite the expression without grouping symbols.<br>",
+      "−3(4 + 5a + 2b)",
+      "<br>= ______ ( ______ ) ___dropdown___ ______ ( ______ ) ___dropdown___ ______ ( ______ )",
+      "<br><br>= ______ ___dropdown___ ______ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "", "", "", "","","","",""],
+    "answer": [
+      "-3",
+      "4",
+      "+",
+      "-3",
+      "5a",
+      "+",
+      "-3",
+      "2b",
+      "-12",
+      "−",
+      "15a",
+      "−",
+      "6b"
+    ]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Simplify the following by expanding and then collecting like terms.<br>",
+      "3(8 + 4d) + 5(1 + 6d)",
+      "<br>= ______ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+      "<br><br>= ______ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "", "","","","",""],
+    "answer": [
+      "24",
+      "+",
+      "12d",
+      "+",
+      "5",
+      "+",
+      "30d",
+      "42d",
+      "+",
+      "29"
+    ]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Simplify the following by expanding and then collecting like terms.<br>",
+      "4(12 − 5k) + 3(8k − 6)",
+      "<br>= ______ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______",
+      "<br><br>= ______ ___dropdown___ ______"
+    ],
+    "dropdown": [
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"],
+      ["+", "−"]
+    ],
+    "input": ["", "", "", "", "", "", "","","","",""],
+    "answer": [
+      "48",
+      "−",
+      "20k",
+      "+",
+      "24k",
+      "−",
+      "18",
+      "4k",
+      "+",
+      "30"
+    ]
+  }
+
+
+
+
+]
+
+
+    }
+  ]
+}
